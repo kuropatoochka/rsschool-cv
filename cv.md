@@ -1,6 +1,5 @@
 # CV
 ## Full Name
-## Self-Introduction
+*Valentina*
 ## Skills
-## Code Examples
-## Education
+**I know HTML.**
